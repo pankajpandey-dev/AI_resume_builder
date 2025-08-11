@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cover Letter</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 40px;
+      line-height: 1.6;
+      color: #2c3e50;
+    }
+    .header {
+      margin-bottom: 20px;
+    }
+    .job-info {
+      margin-bottom: 10px;
+    }
+    .content {
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h2>Cover Letter</h2>
+    <div class="job-info">
+      <strong>Position:</strong> {{ job_title }}<br />
+      {% if company %}<strong>Company:</strong> {{ company }}{% endif %}
+    </div>
+  </div>
+
+  <div class="content">
+    {{ content }}
+  </div>
+
+</body>
+</html>
